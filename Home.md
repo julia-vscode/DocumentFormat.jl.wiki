@@ -20,6 +20,8 @@
 
 # Line-length
 - Lines exceeding 92 characters should be split.
+- There should be no white space at the end of lines.
+- There should be one blank line at the end of a file.
 
 # Symbol Naming
 - `Function`s should be lowercase.
